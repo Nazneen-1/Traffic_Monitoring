@@ -58,14 +58,14 @@ Traffic_Monitoring/
 git clone <your-repo-url>
 cd Traffic_Monitoring
 ```
-###2️⃣ Create and Activate Virtual Environment
+### 2️⃣ Create and Activate Virtual Environment
 
 Windows (PowerShell):
 ```
 python -m venv venv
 .\venv\Scripts\Activate
 ```
-###3️⃣ Install Dependencies
+### 3️⃣ Install Dependencies
 ```
 pip install -r requirements.txt
 ```
@@ -74,11 +74,11 @@ If YOLO dependencies fail:
 pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cpu
 pip install ultralytics
 ```
-###4️⃣ Run Database Migrations
+### 4️⃣ Run Database Migrations
 ```
 python manage.py migrate
 ```
-###5️⃣ Start the Development Server
+### 5️⃣ Start the Development Server
 ```
 python manage.py runserver
 ```
@@ -88,7 +88,7 @@ http://127.0.0.1:8000/
 ```
 ---
 
-##🧪 How It Works
+## 🧪 How It Works
 
 User uploads an image or video
 Frames are extracted and sampled
@@ -98,7 +98,7 @@ Output can be visualized or stored for analysis
 
 ---
 
-##🚀 Future Enhancements
+## 🚀 Future Enhancements
 
 📊 Vehicle count per lane
 ⏱️ Traffic density analysis
