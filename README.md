@@ -86,26 +86,23 @@ Open in browser:
 ```
 http://127.0.0.1:8000/
 ```
+---
+
 ##🧪 How It Works
 
 User uploads an image or video
-
 Frames are extracted and sampled
-
 YOLOv8 detects vehicles in each frame
-
 Results are processed and returned via Django views
-
 Output can be visualized or stored for analysis
+
+---
 
 ##🚀 Future Enhancements
 
 📊 Vehicle count per lane
-
 ⏱️ Traffic density analysis
-
 🚦 Smart signal timing logic
-
 📹 Live webcam/video stream support
 
 📈 Dashboard with charts and analytics
